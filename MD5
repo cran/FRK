@@ -1,4 +1,4 @@
-0ff399cce5bab7935a0bbdb0ee6f9863 *DESCRIPTION
+7f5b798b8dda71aaceda3b104c75b888 *DESCRIPTION
 b4ef236b668ae9dfc8d7298a3509e582 *NAMESPACE
 c0f89677a7b4e0334aa5cbe83eee9a85 *R/AllClass.R
 cf24430caf30ee1d84eccf9a80ce4236 *R/AllGeneric.R
@@ -31,10 +31,10 @@ e2cb89c44ec958d6984ed440cabc7300 *demo/00Index
 790050327eced16e1e83358d6d6711f7 *inst/CITATION
 ba93c0c28fbf8473cdd3f335f711cfa4 *inst/doc/FRK_intro.R
 38a1a825455623dcad6c2d6d6070599a *inst/doc/FRK_intro.Rnw
-bec55bdd2bad3ea941e1bfa12590c84a *inst/doc/FRK_intro.pdf
+fe9c4a80bff0e89e215257ce40daa527 *inst/doc/FRK_intro.pdf
 e9a39d7a31685628b1892cf2f7df3ad7 *inst/doc/FRK_non-Gaussian.R
 70f5da889abb34808ffcfa2ec384e6e4 *inst/doc/FRK_non-Gaussian.Rnw
-29679efd7059145b116ce7511ac0ef41 *inst/doc/FRK_non-Gaussian.pdf
+89be312e9f8efa6f98bc583fa4062b3b *inst/doc/FRK_non-Gaussian.pdf
 0e13d532008db1bfe8b3e9028cdea2ec *man/AIRS_05_2003.Rd
 600e6b85c05cf42b65026bdf05d9c578 *man/Am_data.Rd
 e772af7eb1a3ebb09aee35c52dc6c717 *man/BAUs_from_points.Rd
@@ -84,7 +84,7 @@ f06b69e51786ede55cbfca589d6fec41 *man/type.Rd
 f902d47e9ac8acb738fd65956d7f6bd8 *man/worldmap.Rd
 1e34256826d6cf2e54cad5315fd7b860 *src/FRK-init.h
 58865a6adaf93a0051714fdd6ff91867 *src/FRK-win.def
-5e46626e6fb97e13227ec571279a7d19 *src/FRK.cpp
+0b689b272def337e66bb4d5fa63ca6b1 *src/FRK.cpp
 5d5f0286338948bd87244933bc3b4869 *tests/testthat.R
 488bae8bf95bf0701a154a21dd25893f *tests/testthat/test_BAUs.R
 e96580bb809158236f84879f813b4e39 *tests/testthat/test_SRE.R
@@ -101,4 +101,4 @@ fff0490395ce829e424fc12399927089 *vignettes/FRK_Sections_21_23.tex
 f6e07a4cbd8c9bac418373c1119d24e9 *vignettes/FRK_intro.fdb_latexmk
 d0c793246fbb95d707ef49769b423007 *vignettes/FRK_intro.fls
 70f5da889abb34808ffcfa2ec384e6e4 *vignettes/FRK_non-Gaussian.Rnw
-9d97e6028ad5ff1b5e2b34d776c46655 *vignettes/FRK_non-Gaussian.bib
+79e562e3a1ee5a6b1374acace0be4743 *vignettes/FRK_non-Gaussian.bib
